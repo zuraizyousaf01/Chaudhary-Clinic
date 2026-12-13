@@ -5,6 +5,7 @@ import { ArrowLeft, AlertCircle, Stethoscope, ShieldAlert, HeartPulse, ShieldChe
 import { FadeIn } from "@/components/ui/animations/FadeIn";
 import { SlideUp } from "@/components/ui/animations/SlideUp";
 import { Translate } from "@/components/ui/Translate";
+import { TestimonialCarousel } from "@/components/ui/TestimonialCarousel";
 
 export const metadata: Metadata = {
   title: "CBD Stones & IOC Treatment | Choudhary Clinic",
@@ -232,6 +233,42 @@ export default function CBDStonesPage() {
                 }
               />
             </section>
+
+            {/* Video Section */}
+            <div className="mt-12 pt-8 border-t border-slate-100">
+              <div className="flex flex-col md:flex-row-reverse items-center justify-between gap-8 md:gap-8">
+                <Translate
+                  ur={
+                    <div className="flex-1 text-right md:pl-2 w-full" dir="rtl">
+                      <h3 className="text-[16px] md:text-[20px] font-semibold text-slate-800 mb-2 urdu-text">
+                        پتے کی نالی میں پتھری اور IOC کا علاج
+                        <span className="block text-[12px] md:text-[14px] uppercase tracking-[0.2em] font-normal mt-2 text-slate-500" dir="ltr">CBD Stones &amp; IOC Video</span>
+                      </h3>
+                      <div className="w-12 h-0.5 bg-primary mb-4 ml-auto"></div>
+                      <p className="text-[14px] md:text-[16px] text-slate-600 urdu-text">
+                        پتے کی نالی (CBD) میں پتھری اور اس کے جدید علاج کے بارے میں ویڈیو دیکھیں۔
+                        <span className="block text-[12px] md:text-[14px] font-normal mt-1" dir="ltr">Watch our video on CBD stones and modern IOC treatment.</span>
+                      </p>
+                    </div>
+                  }
+                  en={
+                    <div className="flex-1 text-left w-full">
+                      <h3 className="text-[16px] md:text-[20px] font-semibold text-slate-800 mb-2">
+                        CBD Stones &amp; IOC Video
+                      </h3>
+                      <div className="w-12 h-0.5 bg-primary mb-4"></div>
+                      <p className="text-[14px] md:text-[16px] text-slate-600">
+                        Watch our video on CBD stones and modern IOC treatment.
+                      </p>
+                    </div>
+                  }
+                />
+
+                <div className="flex-shrink-0 w-full sm:w-[240px] md:w-[280px] lg:w-[325px]">
+                  <TestimonialCarousel videos={["/videos/CBD.mp4"]} />
+                </div>
+              </div>
+            </div>
 
           </div>
         </SlideUp>

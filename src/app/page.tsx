@@ -80,7 +80,7 @@ export default function Home() {
               </a>
               <Link
                 href="/services"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-theme-dark px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-medium text-white shadow-sm hover:bg-slate-700 transition-colors border border-slate-700"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-teal-600 px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-white shadow-lg hover:bg-teal-700 transition-all hover:scale-105"
               >
                 Explore Services
               </Link>
